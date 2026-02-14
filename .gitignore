@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+airline_env/
+
+# Environment variables
+.env
+
+# FAISS files
+faiss_index.bin
+faiss_docs.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
